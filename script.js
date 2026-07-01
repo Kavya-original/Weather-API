@@ -86,7 +86,7 @@ async function searchWeather(){
     message.style.display="none";
     container.classList.add("hidden");
     try{
-        const response=await fetch("http://localhost:8000/weather",{
+        const response=await fetch("https://weather-api-3fw1.onrender.com/weather",{
             method:"POST",
             headers:{
                 "Content-Type":"application/json"
