@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 id="appName">Weather App</h1>
+    <div class="search">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+    </div>
+    <div id="loading">
+        Loading...
+    </div>
+    <div id="message"></div>
+    <div id="container" class="hidden">
+        <div class="display" id="weatherImage">
+            <div id="city">City Name</div>
+            <img
+                src="sunny day.png"
+                id="MainWeatherIcon"
+                height="200"
+                width="200">
+            <div id="weather">Sunny</div>
+        </div>
+        <div id="details">
+            <div class="display info">
+                <img
+                    src="temperature.png"
+                    class="img">
+                <div
+                    class="details"
+                    id="temperature">
+                    -- °C
+                </div>
+            </div>
+            <div class="display info">
+                <img
+                    src="wind speed.png"
+                    class="img">
+                <div
+                    class="details"
+                    id="windSpeed">
+                    -- km/h
+                </div>
+            </div>
+            <div class="display info">
+                <img
+                    src="humidity.png"
+                    class="img">
+                <div
+                    class="details"
+                    id="humidityPercent">
+                    -- %
+                </div>
+            </div>
+            <div class="display info">
+                <img
+                    src="atmospheric pressure.png"
+                    class="img">
+                <div
+                    class="details"
+                    id="atmosphericPressure">
+                    -- hPa
+                </div>
+            </div>
+        </div>
+        <div
+            class="display future"
+            id="forecastDetails">
+            <h4 style="color:rgb(227,229,230);">
+                Upcoming Days :
+            </h4>
+            <div id="days">
+                <div class="day">
+                    <img
+                        src="sunny day.png"
+                        class="smallWeather"
+                        id="fc1">
+                    <div id="date1">
+                        Date
+                    </div>
+                    <div id="day1">
+                        Day
+                    </div>
+                </div>
+                <div class="day">
+                    <img
+                        src="sunny day.png"
+                        class="smallWeather"
+                        id="fc2">
+                    <div id="date2">
+                        Date
+                    </div>
+                    <div id="day2">
+                        Day
+                    </div>
+                </div>
+                <div class="day">
+                    <img
+                        src="sunny day.png"
+                        class="smallWeather"
+                        id="fc3">
+                    <div id="date3">
+                        Date
+                    </div>
+                    <div id="day3">
+                        Day
+                    </div>
+                </div>
+                <div class="day">
+                    <img
+                        src="sunny day.png"
+                        class="smallWeather"
+                        id="fc4">
+                    <div id="date4">
+                        Date
+                    </div>
+                    <div id="day4">
+                        Day
+                    </div>
+                </div>
+                <div class="day">
+                    <img
+                        src="sunny day.png"
+                        class="smallWeather"
+                        id="fc5">
+                    <div id="date5">
+                        Date
+                    </div>
+                    <div id="day5">
+                        Day
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
