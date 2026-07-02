@@ -4,11 +4,11 @@ A responsive weather application built using HTML, CSS, JavaScript, and FastAPI.
 
 ## Live Demo
 
-https://your-frontend-url.onrender.com
+https://weather-api-kavya.onrender.com
 
 ## Backend API
 
-https://your-backend-url.onrender.com/docs
+https://weather-api-3fw1.onrender.com/docs
 
 ## Tech Stack
 
